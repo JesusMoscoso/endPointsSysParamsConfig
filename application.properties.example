@@ -1,0 +1,21 @@
+# Configuración de ejemplo para Config Service
+# Copiar este archivo como application.properties y configurar con valores reales
+
+# Puerto del servidor
+server.port=8081
+
+# Configuración para conectarse a la base de datos
+spring.datasource.url=jdbc:postgresql://localhost:5434/tu_base_de_datos
+spring.datasource.username=tu_usuario
+spring.datasource.password=tu_contraseña
+spring.datasource.driver-class-name=org.postgresql.Driver
+
+# Configuración JPA/Hibernate
+spring.jpa.hibernate.ddl-auto=none
+spring.jpa.show-sql=false
+spring.jpa.properties.hibernate.format_sql=true
+spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+
+# Logging (configurar según ambiente)
+logging.level.org.hibernate.SQL=INFO
+logging.level.org.hibernate.orm.jdbc.bind=INFO
